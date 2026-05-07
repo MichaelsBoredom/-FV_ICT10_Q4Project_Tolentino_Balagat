@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Highlights of Our 10-Sapphire Journey</title>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.3.1/core.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style2.css') }}">
+
+    <py-config>
+        packages = ['numpy', 'matplotlib']
+    </py-config>
+
+    <style>
+        body { font-family: 'Times New Roman', Times, serif; margin: 0; background: #edf2f7; }
+        .navbar { background: #1a3a52; padding: 12px 20px; color: white; display: flex; justify-content: flex-start; gap: 20px; }
+        .navbar a { color: white; text-decoration: none; font-weight: 600; }
+        .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding: 20px; }
+        .card { border: 1px solid #ccc; padding: 10px; text-align: center; background: #f9f9f9; overflow: hidden; }
+        .card img { width: 100%; height: 260px; object-fit: cover; object-position: 50% 20%; display: block; }
+        .footer { text-align: center; padding: 15px; background: #f0f0f0; margin-top: 20px; }
+        button { margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="navbar">
+        <a href="index.html">Gallery</a>
+        <a href="classmatesystem.html">Classmates</a>
+        <a href="attendancetracker.html">Attendance Tracker</a>
+    </div>
+
+    <h1 style="text-align:center;">Highlights of Our 10-Sapphire Journey</h1>
+
+    <!-- Grid of 8 classmates -->
+    <div class="grid">
+        <div class="card">
+            <h3>Teacher's Day!</h3>
+            <img src="https://cdn.discordapp.com/attachments/749123499775492138/1501788010130309200/Class_pics_ICT.png?ex=69fd5893&is=69fc0713&hm=13b026e9864d6ea14c9dac6571ac0f1ab702b2dde003fb310fe15414b29b57af&" alt="Teachers day">
+        </div>
+        <div class="card">
+            <h3>Joint Campout</h3>
+            <img src="https://cdn.discordapp.com/attachments/749123499775492138/1501792305814704208/Class_pics_ICT_1.png?ex=69fd5c93&is=69fc0b13&hm=1f3d72c1f68dfb7b64f7ccc96e20468b0f91a5642909102ab5021aa8963a3e7e&" alt="Joint Campout!">
+        </div>
+        <div class="card">
+            <h3>AJ Kalinga</h3>
+            <img src="https://cdn.discordapp.com/attachments/1272472350423519265/1501793361235808306/653713114_1358675126293605_6303554610162160660_n.png?ex=69fd5d8f&is=69fc0c0f&hm=6e40bd5b8bdafb5e1bc621650254fd0c179c356f07d447c39bb0f76808818a67&" alt="AJ Kalinga">
+        </div>
+        <div class="card">
+            <h3>Poetry Speaking Festival</h3>
+            <img src="https://cdn.discordapp.com/attachments/1272472350423519265/1501793614521696377/646711657_1346444550849996_936691707245065649_n.png?ex=69fd5dcb&is=69fc0c4b&hm=67e471f319534aab97d76990b63cb062b1b480838b8041ef2d38ee70a450bb66&" alt="Public Speaking Festival">
+        </div>
+        <div class="card">
+            <h3>Halloween Party</h3>
+            <img src="https://cdn.discordapp.com/attachments/749123499775492138/1501794252383064235/Class_pics_ICT_2.png?ex=69fd5e63&is=69fc0ce3&hm=56c1b977e5117a3c9bd3c37aaecb12300e32dfb2e22ead244ca3aec4d4843987&" alt="Halloween Party">
+        </div>
+        <div class="card">
+            <h3>Mini Mart</h3>
+            <img src="https://cdn.discordapp.com/attachments/1272472350423519265/1501794404401418260/602398887_1290191633141955_7042599848983183481_n.png?ex=69fd5e88&is=69fc0d08&hm=fbfcececcc14d8690d695b91acc9d395f60857cd98d1af53588872f46b26b92b&" alt="Mini Mart">
+        </div>
+        <div class="card">
+            <h3>Intramurals</h3>
+            <img src="https://cdn.discordapp.com/attachments/1272472350423519265/1501795710465740821/image.png?ex=69fd5fbf&is=69fc0e3f&hm=d2d6960e19af6508cf3cb8b76e760f5b166b8b27eb1fdefb8499c91700e9c176&" alt="Intramurals">
+        </div>
+        <div class="card">
+            <h3>Christmas Party</h3>
+            <img src="https://cdn.discordapp.com/attachments/1272472350423519265/1501795811510587432/image.png?ex=69fd5fd7&is=69fc0e57&hm=408f331378af4c1d1e4fa76b78f5af3f67d025e95025900fb4f95bacad2169c0&" alt="Christmas Party">
+        </div>
+    </div>
+
+    <!-- Output area -->
+    <div id="output" style="text-align:center; margin-top:20px;"></div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2025–2026 10-Sapphire. All rights reserved.
+    </div>
+
+    <!-- External Python file -->
+    <script type="py" src="main.py"></script>
+</body>
+</html>
